@@ -1,0 +1,13 @@
+font_family Hasklug
+font_size 11.5
+background_opacity 0.80
+
+cursor_shape beam
+cursor_trail 3
+
+window_margin 22
+
+confirm_os_window_clos 0
+
+
+
